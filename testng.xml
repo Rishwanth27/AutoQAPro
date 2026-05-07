@@ -1,0 +1,26 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AutoQA Suite">
+
+    <listeners>
+
+        <listener class-name="com.autoqa.listeners.TestListener"/>
+
+    </listeners>
+
+    <test name="AutomationTests">
+
+        <classes>
+
+            <class name="com.autoqa.tests.LoginTest"/>
+            <class name="com.autoqa.tests.RegisterTest"/>
+            <class name="com.autoqa.tests.ProductTest"/>
+            <class name="com.autoqa.tests.CartTest"/>
+            <class name="com.autoqa.tests.CheckoutTest"/>
+            <class name="com.autoqa.tests.ValidationTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
